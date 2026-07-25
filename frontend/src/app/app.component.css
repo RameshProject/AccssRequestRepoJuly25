@@ -1,0 +1,7 @@
+.container { max-width: 700px; margin: 2rem auto; font-family: Arial, sans-serif; }
+form { display: flex; flex-direction: column; gap: 0.6rem; background: white; padding: 1rem; border-radius: 8px; }
+input, textarea, button { padding: 0.7rem; }
+button { cursor: pointer; }
+.message { color: green; margin-top: 0.8rem; }
+.error { color: red; margin-top: 0.8rem; }
+.card { background: white; margin-top: 1rem; padding: 1rem; border-radius: 8px; }

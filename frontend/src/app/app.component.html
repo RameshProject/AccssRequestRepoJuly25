@@ -1,0 +1,29 @@
+<div class="container">
+  <h1>Access Request</h1>
+
+  <form (ngSubmit)="submit()" #requestForm="ngForm">
+    <label>Account</label>
+    <input name="account" [(ngModel)]="form.account" required />
+
+    <label>Entitlement</label>
+    <input name="entitlement" [(ngModel)]="form.entitlement" required />
+
+    <label>Justification</label>
+    <textarea name="justification" [(ngModel)]="form.justification" required></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <div class="message" *ngIf="message">{{ message }}</div>
+  <div class="error" *ngIf="error">{{ error }}</div>
+
+  <div class="card">
+    <h2>Existing Requests</h2>
+    <ul>
+      <li *ngFor="let request of requests">
+        <strong>{{ request.account }}</strong> - {{ request.entitlement }} ({{ request.status }})<br />
+        {{ request.justification }}
+      </li>
+    </ul>
+  </div>
+</div>

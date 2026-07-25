@@ -1,0 +1,8 @@
+com\example\accessrequest\entity\AccessRequest.class
+com\example\accessrequest\exception\ApiExceptionHandler.class
+com\example\accessrequest\dto\AccessRequestResponse.class
+com\example\accessrequest\repository\AccessRequestRepository.class
+com\example\accessrequest\controller\AccessRequestController.class
+com\example\accessrequest\dto\CreateAccessRequestRequest.class
+com\example\accessrequest\service\AccessRequestService.class
+com\example\accessrequest\AccessRequestApplication.class

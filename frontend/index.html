@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Access Request App</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; background: #f7f7f7; }
+      form { background: white; padding: 1rem; border-radius: 8px; max-width: 480px; }
+      label { display: block; margin-top: 0.75rem; }
+      input, textarea, button { width: 100%; padding: 0.6rem; margin-top: 0.25rem; }
+      .error { color: #b91c1c; margin-top: 0.5rem; }
+      .success { color: #166534; margin-top: 0.5rem; }
+      .card { background: white; padding: 1rem; margin-top: 1rem; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>Access Request</h1>
+    <form id="request-form">
+      <label>Account</label>
+      <input id="account" required />
+      <label>Entitlement</label>
+      <input id="entitlement" required />
+      <label>Justification</label>
+      <textarea id="justification" required></textarea>
+      <button type="submit">Submit</button>
+      <div id="message" class="success"></div>
+      <div id="error" class="error"></div>
+    </form>
+
+    <div class="card">
+      <h2>Existing Requests</h2>
+      <ul id="requests-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
